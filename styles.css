@@ -304,3 +304,21 @@ nav .links a[aria-current] { color: var(--gold-200); }
 @media (max-width: 420px) { .brand.studio { font-size: 20px; } nav .links { gap: 0; } nav .links a { padding: 7px 7px; } }
 @media (max-width: 860px) { .phone-row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 18px; margin: 0 -18px; padding: 4px 18px 18px; } .phone-row figure { flex: 0 0 62%; max-width: 250px; scroll-snap-align: center; } }
 @media (max-width: 760px) { .nb-hero .copy { padding: 48px 20px 38px; } .nb-hero .tagline { font-size: 17px; } .shots, .pro { grid-template-columns: 1fr; } .hero-phones { gap: 14px; } .hero-phones .third { display: none; } .hero-shot { padding: 0 14px 14px; } }
+
+/* ---- main page: the app's Purple (Light) scenic theme ---- */
+.home { background: #2b1d52; }
+.home::before { height: 100vh; height: 100lvh; bottom: auto; background: linear-gradient(180deg, rgba(30, 18, 66, .3), rgba(30, 18, 66, .06) 60%), url("assets/purple-scene.webp") 62% 50% / cover no-repeat; }
+.home .studio-hero h1 { color: #fff; text-shadow: 0 3px 22px rgba(24, 12, 58, .75), 0 1px 3px rgba(24, 12, 58, .6); }
+.home .studio-hero p { color: #fff; font-weight: 500; text-shadow: 0 1px 12px rgba(24, 12, 58, .95), 0 1px 3px rgba(24, 12, 58, .8); }
+.home .app-card, .home .contact { color: #241a38; background: rgba(244, 239, 252, .93); border: 1px solid rgba(255, 255, 255, .75); box-shadow: 0 24px 50px -22px rgba(24, 12, 58, .75); }
+.home .app-card:hover { border-color: #7a4fc0; }
+.home .app-card:focus-within { outline-color: #fff; }
+.home .app-card .where, .home .app-card .go, .home .contact p a { color: #6a3fb0; }
+.home .app-card .body > p, .home .contact p { color: #51466a; }
+.home .contact { max-width: 760px; margin: 56px auto 0; padding: 44px 28px; border-radius: 26px; }
+.home .contact p a { text-decoration: underline; text-underline-offset: 3px; }
+.home .contact .btn { color: #fff; background: #7a4fc0; border-color: #6a3fb0; box-shadow: 0 10px 22px -10px rgba(90, 50, 160, .8); }
+.home .contact .btn:hover { background: #6a3fb0; }
+.home footer { margin-top: 64px; padding: 30px 24px; background: rgba(30, 18, 66, .72); }
+.home footer .mark, .home footer .footer-links a { color: #f4effc; }
+@media (max-width: 800px) { .home .contact { margin: 40px 18px 0; } }
